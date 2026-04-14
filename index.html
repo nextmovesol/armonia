@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Armonia Bonn | Authentisch Mediterran</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Erleben Sie authentische griechisch-mediterrane Küche in Bonn-Duisdorf. Frische Zutaten, traditionelle Rezepte und herzliche Gastfreundschaft im Restaurant Armonia.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <!-- Ionicons for Icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header id="main-header">
+        <div class="container nav-container">
+            <nav>
+                <a href="#" class="logo">
+                    <img src="Bilder/logo-transparent.png" alt="Armonia Logo">
+                </a>
+                <div class="nav-links">
+                    <a href="#about">Über uns</a>
+                    <a href="speisekarte.html">Speisekarte</a>
+                    <a href="#gallery">Galerie</a>
+                    <a href="#reviews">Bewertungen</a>
+                    <a href="#contact">Kontakt</a>
+                    <a href="https://www.instagram.com/armonia_restaurant/" target="_blank" class="social-link header-instagram">
+                        <ion-icon name="logo-instagram"></ion-icon>
+                    </a>
+                    <a href="#contact" class="btn btn-primary">Reservieren</a>
+                </div>
+                <div class="mobile-toggle" id="mobile-menu-btn">
+                    <ion-icon name="menu-outline"></ion-icon>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-close" id="mobile-menu-close">
+            <ion-icon name="close-outline"></ion-icon>
+        </div>
+        <div class="mobile-nav-links">
+            <a href="#about">Über uns</a>
+            <a href="speisekarte.html">Speisekarte</a>
+            <a href="#gallery">Galerie</a>
+            <a href="#reviews">Bewertungen</a>
+            <a href="#contact">Kontakt</a>
+            <a href="https://www.instagram.com/armonia_restaurant/" target="_blank" class="social-link">
+                <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+            <a href="#contact" class="btn btn-primary">Reservieren</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container hero-content">
+            <div class="hero-logo-small">
+                <img src="Bilder/logo-transparent.png" alt="Armonia">
+            </div>
+            <span class="hero-subtitle">Griechisch-Mediterrane Küche · Bonn-Duisdorf</span>
+            <h1>Authentisch.<br>Mediterran.</h1>
+            <p>Erleben Sie die Aromen des Mittelmeers in einem eleganten Ambiente — frische Zutaten, traditionelle Rezepte und echte griechische Gastfreundschaft.</p>
+            <a href="tel:022836936068" class="btn btn-primary">
+                Tisch reservieren: 0228 36936068
+                <ion-icon name="arrow-forward-outline"></ion-icon>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <img src="Bilder/eukalyptus.png" class="decor-eucalyptus decor-left" alt="" aria-hidden="true">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="Bilder/innen.webp" alt="Restaurant Innenansicht">
+                </div>
+                <div class="about-content">
+                    <span class="section-tag">Seit Jahren in Bonn-Duisdorf</span>
+                    <h2>Original griechische Küche</h2>
+                    <p>Von vegetarischen Spezialitäten über frischen Fisch bis hin zu zartem Fleisch — täglich bereiten wir außergewöhnliche griechische Gerichte nach traditionellen Rezepten zu. Unsere Küche erzählt Geschichten von Mittelmeerküsten und griechischen Familientischen. Herzliche Gastfreundschaft in warmem, angenehmen Ambiente erwartet Sie.</p>
+                    
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <div class="feature-icon"><ion-icon name="leaf-outline"></ion-icon></div>
+                            <span>Täglich frisch</span>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon"><ion-icon name="restaurant-outline"></ion-icon></div>
+                            <span>Traditionelle Rezepte</span>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon"><ion-icon name="heart-outline"></ion-icon></div>
+                            <span>Herzliche Atmosphäre</span>
+                        </div>
+                    </div>
+
+                    <div style="text-align: center; margin-top: 20px;">
+                        <a href="tel:022836936068" class="btn btn-primary">Reservieren: 0228 36936068</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tageskarte Section -->
+    <section class="tageskarte" id="tageskarte" style="background-color: var(--white); border-bottom: 1px solid var(--secondary-color);">
+        <img src="Bilder/eukalyptus-rechts.png" class="decor-eucalyptus decor-right" alt="" aria-hidden="true">
+        <div class="container text-center">
+            <span class="section-tag" style="color: #d15635;">Heute für Sie</span>
+            <h2>Aktuelle Tageskarte</h2>
+            <p>Wechselnde Spezialitäten, frisch zubereitet solange der Vorrat reicht.</p>
+            <div class="tageskarte-content" style="max-width: 600px; margin: 40px auto; background: var(--secondary-color); padding: 50px 40px; border-radius: var(--border-radius); box-shadow: var(--shadow-sm); text-align: center;">
+                <div style="font-size: 4rem; color: var(--primary-color); margin-bottom: 20px;">
+                    <ion-icon name="document-text-outline"></ion-icon>
+                </div>
+                <h3 style="margin-bottom: 15px;">Unsere aktuelle Tageskarte</h3>
+                <p style="margin-bottom: 30px; color: var(--text-muted);">Entdecken Sie unsere täglich wechselnden Spezialitäten und saisonalen Highlights bequem als PDF.</p>
+                <a href="tageskarte.jpeg" target="_blank" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 10px;">
+                    <ion-icon name="image-outline"></ion-icon>
+                    Tageskarte ansehen
+                </a>
+            </div>
+            <div style="text-align: center;">
+                <a href="#contact" class="btn btn-outline" style="margin-top: 20px;">Tisch für heute reservieren</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Speisekarte Teaser Section -->
+    <section class="menu-teaser" id="menu" style="background-color: var(--secondary-color);">
+        <img src="Bilder/eukalyptus.png" class="decor-eucalyptus decor-left" alt="" aria-hidden="true">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag">Kulinarik & Genuss</span>
+                <h2>Unsere Speise- & Getränkekarte</h2>
+                <p style="max-width: 600px; margin: 0 auto; margin-bottom: 40px;">Entdecken Sie unsere authentischen mediterranen Spezialitäten, von frischem Fisch bis hin zu erlesenen griechischen Weinen.</p>
+            </div>
+            <div class="menu-teaser-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 30px;">
+                <div class="menu-card" style="background: var(--white); padding: 40px; border-radius: var(--border-radius); text-align: center; box-shadow: var(--shadow-md);">
+                    <div style="font-size: 3rem; color: var(--primary-color); margin-bottom: 20px;"><ion-icon name="restaurant-outline"></ion-icon></div>
+                    <h3>Speisekarte</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 30px;">Traditionelle Vorspeisen, frischer Fisch, Lamm und griechische Spezialitäten vom Grill.</p>
+                    <a href="speisekarte.html#speisen" class="btn btn-outline" style="width: 100%;">Zu den Speisen</a>
+                </div>
+                <div class="menu-card" style="background: var(--white); padding: 40px; border-radius: var(--border-radius); text-align: center; box-shadow: var(--shadow-md);">
+                    <div style="font-size: 3rem; color: var(--primary-color); margin-bottom: 20px;"><ion-icon name="wine-outline"></ion-icon></div>
+                    <h3>Getränkekarte</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 30px;">Griechische Weine, erfrischende Aperitifs und Heißgetränke für jeden Anlass.</p>
+                    <a href="speisekarte.html#getraenke" class="btn btn-outline" style="width: 100%;">Zu den Getränken</a>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 50px;">
+                <a href="speisekarte.html" class="btn btn-primary">Gesamte Karte ansehen <ion-icon name="arrow-forward-outline"></ion-icon></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery" style="background-color: var(--white);">
+        <img src="Bilder/eukalyptus-rechts.png" class="decor-eucalyptus decor-right" alt="" aria-hidden="true">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag">Galerie</span>
+                <h2>Unsere Küche</h2>
+                <p>Lassen Sie sich von unseren frischen, mit Liebe zubereiteten Gerichten inspirieren.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="Bilder/essen_neu_1.jpeg" alt="Griechischer Bauernsalat">
+                    <div class="gallery-overlay">
+                        <h4>Griechischer Bauernsalat</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Bilder/essen_neu_2.jpeg" alt="gegrillter Oktopus">
+                    <div class="gallery-overlay">
+                        <h4>gegrillter Oktopus</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Bilder/essen_neu_3.jpeg" alt="gefüllte Weinblätter">
+                    <div class="gallery-overlay">
+                        <h4>gefüllte Weinblätter</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Bilder/essen_neu_4.jpeg" alt="Kabeljau mit Beurre blanc und Spinat">
+                    <div class="gallery-overlay">
+                        <h4>Kabeljau mit Beurre blanc und Spinat</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Bilder/essen_neu_5.jpeg" alt="Griechische Weine">
+                    <div class="gallery-overlay">
+                        <h4>Griechische Weine</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Bilder/essen_neu_6.jpeg" alt="Authentischer Genuss">
+                    <div class="gallery-overlay">
+                        <h4>Authentischer Genuss</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews">
+        <img src="Bilder/eukalyptus.png" class="decor-eucalyptus decor-left" alt="" aria-hidden="true">
+        <div class="container">
+            <div class="text-center review-stats">
+                <span class="section-tag">Bewertungen</span>
+                <h2>Was unsere Gäste sagen</h2>
+                <p>Echte Meinungen unserer zufriedenen Gäste — aus Google-Bewertungen.</p>
+                <div class="stars">
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon>
+                    <ion-icon name="star-half"></ion-icon>
+                </div>
+                <p><strong>4,4 / 5,0</strong> Basierend auf Google-Bewertungen</p>
+            </div>
+
+            <div class="review-cards">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="avatar" style="background-color: #6b7a54;">G</div>
+                            <div>
+                                <small>Google-Rezension</small>
+                            </div>
+                        </div>
+                        <div class="google-logo">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google">
+                        </div>
+                    </div>
+                    <div class="stars" style="font-size: 0.9rem;">
+                        <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon>
+                    </div>
+                    <p>Wir waren gestern das erste Mal in dem Restaurant und waren sehr zufrieden. Der Service und das Essen waren auf Zack und sehr lecker. Auch die Atmosphäre hat uns auch gefallen, es war sehr voll aber nicht zu laut.</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="avatar" style="background-color: #4a5a3a;">G</div>
+                            <div>
+                                <small>Google-Rezension</small>
+                            </div>
+                        </div>
+                        <div class="google-logo">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google">
+                        </div>
+                    </div>
+                    <div class="stars" style="font-size: 0.9rem;">
+                        <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon>
+                    </div>
+                    <p>Ich war mit meinem Freund im Armonia essen und wir hatten einen richtig schönen Abend. Schon die Vorspeise mit Weinblättern war super lecker und hat direkt Lust auf mehr gemacht. Als Hauptgang hatte ich Kabeljau, perfekt gegart und mit einer richtig besonderen, aromatischen Sauce. So etwas habe ich noch nie gegessen. Das Dessert war ein toller Abschluss, und auch der Service war total herzlich und aufmerksam. Besonders gut gefallen hat mir die Weinempfehlung, die perfekt zu meinem Geschmack gepasst hat. Ein Ort, an dem man sich einfach wohlfühlt und merkt, dass alles mit Liebe gemacht ist.🍷🐟</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="avatar" style="background-color: #8f9e77;">G</div>
+                            <div>
+                                <small>Google-Rezension</small>
+                            </div>
+                        </div>
+                        <div class="google-logo">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google">
+                        </div>
+                    </div>
+                    <div class="stars" style="font-size: 0.9rem;">
+                        <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon>
+                    </div>
+                    <p>Wir haben hier sehr lecker gegessen – frische Zutaten, kreative und liebevoll zubereitete Gerichte! Wir waren mit der neuen Speisekarte sehr positiv überrascht und haben erfahren, dass es einen neuen Besitzer gibt. Das Ambiente ist warm und wir haben uns wohl gefühlt. Man merkt, dass hier Qualität wichtig ist. Wir kommen auf jeden Fall wieder! 🍷🍽️</p>
+                </div>
+            </div>
+
+            <div class="review-cta-box">
+                <h3>Waren Sie bei uns? Teilen Sie Ihre Erfahrung!</h3>
+                <p>Ihre Bewertung hilft anderen Gästen und freut unser Team sehr.</p>
+                <div class="cta-buttons">
+                    <a href="https://www.google.com/search?q=Armonia+Restaurant+Bonn&ludocid=18094601709137461219#lrd=0x47bf1dff801c1c81:0xfb1cf06299507fe3,3,1" target="_blank" class="btn btn-primary">
+                        <ion-icon name="star-outline"></ion-icon>
+                        Google-Bewertung schreiben
+                    </a>
+                    <a href="#contact" class="btn btn-outline">Tisch reservieren</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <img src="Bilder/eukalyptus-rechts.png" class="decor-eucalyptus decor-right" alt="" aria-hidden="true">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag">Kontakt</span>
+                <h2>Wir freuen uns auf Sie</h2>
+                <p>Fragen, Anregungen oder eine Reservierungsanfrage — wir sind für Sie da.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info-panel">
+                    <div class="info-card">
+                        <h4><ion-icon name="call-outline"></ion-icon> Telefonische Reservierung</h4>
+                        <p>Der schnellste Weg zu Ihrem Wunschtisch — einfach anrufen!</p>
+                        <div style="text-align: center; margin-top: 15px;">
+                            <a href="tel:022836936068" class="btn btn-primary">0228 36936068</a>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <h4><ion-icon name="location-outline"></ion-icon> Adresse</h4>
+                        <p>Restaurant Armonia<br>Rochusstraße 262<br>53123 Bonn-Duisdorf</p>
+                        <a href="https://www.google.com/maps/place/Armonia+Restaurant+griechisch,+mediterrane+K%C3%BCche/@50.7137689,7.0453228,17z/data=!4m6!3m5!1s0x47bf1dff801c1c81:0xfb1cf06299507fe3!8m2!3d50.7137689!4d7.0453228!16s%2Fg%2F1hc95glqc" target="_blank" style="color: var(--primary-color); text-decoration: none; font-weight: 600; display: flex; align-items: center; gap: 5px; margin-top: 10px;">
+                            <ion-icon name="map-outline"></ion-icon>
+                            In Google Maps öffnen
+                        </a>
+                    </div>
+
+                    <div class="info-card">
+                        <h4><ion-icon name="time-outline"></ion-icon> Öffnungszeiten</h4>
+                        <div class="hours-table">
+                            <div><span>Montag</span> <span class="closed">Geschlossen</span></div>
+                            <div><span>Dienstag</span> <span class="closed">Geschlossen</span></div>
+                            <div><span>Mittwoch</span> <span>17:30 – 00:00</span></div>
+                            <div><span>Donnerstag</span> <span>17:30 – 00:00</span></div>
+                            <div><span>Freitag</span> <span>17:30 – 00:00</span></div>
+                            <div><span>Samstag</span> <span>17:30 – 00:00</span></div>
+                            <div><span>Sonntag</span> <span>17:30 – 00:00</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-panel">
+                    <form action="https://formsubmit.co/nextmove.solutions1@gmail.com" method="POST">
+                        <input type="hidden" name="_captcha" value="false">
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" id="name" name="Name" placeholder="Ihr Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-Mail *</label>
+                            <input type="email" id="email" name="Email" placeholder="ihre@email.de" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Nachricht *</label>
+                            <textarea id="message" name="Nachricht" rows="5" placeholder="Ihre Nachricht, Reservierungswunsch oder Frage ..." required></textarea>
+                        </div>
+                        <div class="form-group" style="display: flex; gap: 10px; align-items: flex-start; margin-top: 15px;">
+                            <input type="checkbox" id="dsgvo" name="Datenschutz_akzeptiert" required style="width: auto; margin-top: 5px; cursor: pointer;">
+                            <label for="dsgvo" style="font-size: 0.85rem; font-weight: 400; line-height: 1.4; margin: 0; color: var(--text-muted);">Ich stimme zu, dass meine Angaben zur Kontaktaufnahme und Zuordnung für eventuelle Rückfragen gespeichert werden. Diese Einwilligung ist jederzeit widerrufbar. Details hierzu entnehmen Sie der <a href="datenschutz.html" style="color: var(--primary-color);">Datenschutzerklärung</a>. *</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            Nachricht senden
+                            <ion-icon name="arrow-forward-outline"></ion-icon>
+                        </button>
+                        <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 15px; text-align: center;">
+                            Für schnelle Reservierungen empfehlen wir den Anruf: 0228 36936068
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="Bilder/logo-transparent.png" alt="Armonia Logo">
+                    </div>
+                    <p style="opacity: 0.7; margin-bottom: 20px;">Griechisch-mediterrane Küche in Bonn-Duisdorf. Gemeinsam genießen — mit Leidenschaft und Gastfreundschaft.</p>
+                    <a href="tel:022836936068" class="btn btn-outline" style="border-color: rgba(255,255,255,0.2); color: white;">Tisch reservieren</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Kontakt & Öffnungszeiten</h4>
+                    <p style="opacity: 0.7; margin-bottom: 10px;"><ion-icon name="location-outline"></ion-icon> Bonn-Duisdorf</p>
+                    <p style="opacity: 0.7; margin-bottom: 20px;"><ion-icon name="call-outline"></ion-icon> 0228 36936068</p>
+                    <p style="opacity: 0.7; font-size: 0.9rem;">
+                        <strong>Öffnungszeiten:</strong><br>
+                        Mi – Sa & So: 17:30 – 00:00<br>
+                        Mo & Di: Geschlossen
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Rechtliches</h4>
+                    <ul>
+                        <li><a href="impressum.html">Impressum</a></li>
+                        <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
+                        <li><a href="cookies.html">Cookie-Richtlinie</a></li>
+                        <li><a href="https://www.google.com/maps/place/Armonia+Restaurant+griechisch,+mediterrane+K%C3%BCche/@50.7137689,7.0453228,17z/data=!4m6!3m5!1s0x47bf1dff801c1c81:0xfb1cf06299507fe3!8m2!3d50.7137689!4d7.0453228!16s%2Fg%2F1hc95glqc" target="_blank">Google Unternehmensprofil</a></li>
+                    </ul>
+                    <h4 style="margin-top: 30px;">Bewertung schreiben</h4>
+                    <a href="https://www.google.com/search?q=Armonia+Restaurant+Bonn&ludocid=18094601709137461219#lrd=0x47bf1dff801c1c81:0xfb1cf06299507fe3,3,1" target="_blank" style="color: rgba(255,255,255,0.7); text-decoration: none;"><ion-icon name="star-outline"></ion-icon> Google Bewertung schreiben →</a>
+                </div>
+            </div>
+            <div style="margin-top: 60px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); text-align: center; opacity: 0.5; font-size: 0.8rem;">
+                &copy; 2026 Armonia Restaurant. Alle Rechte vorbehalten.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Button -->
+    <a href="#contact" class="btn btn-primary floating-reservieren">
+        <ion-icon name="calendar-outline" style="font-size: 1.2rem;"></ion-icon>
+        Reservieren
+    </a>
+
+    <!-- Cookie Banner -->
+    <div id="cookie-banner" style="position: fixed; bottom: 0; left: 0; width: 100%; background: #120e24; color: white; padding: 20px; z-index: 9999; display: none; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px; box-shadow: 0 -5px 20px rgba(0,0,0,0.2);">
+        <div style="flex: 1; min-width: 300px; font-size: 0.9rem; opacity: 0.9;">
+            Wir nutzen essentielle Cookies, um Funktionen wie Schriftarten (Google Fonts) und das Layout dieser Website fehlerfrei darzustellen. Mit Klick auf "Akzeptieren" stimmen Sie der Nutzung zu. <a href="datenschutz.html" style="color: #fff; text-decoration: underline;">Datenschutzerklärung</a> | <a href="cookies.html" style="color: #fff; text-decoration: underline;">Cookie-Richtlinie</a>
+        </div>
+        <div style="display: flex; gap: 10px;">
+            <button onclick="acceptCookies()" class="btn btn-primary" style="padding: 10px 20px; border-radius: 8px;">Akzeptieren</button>
+            <button onclick="acceptCookies()" class="btn btn-outline" style="padding: 10px 20px; border-radius: 8px; border-color: rgba(255,255,255,0.3); color: white;">Nur Essentielle</button>
+        </div>
+    </div>
+    <script>
+        function acceptCookies() {
+            localStorage.setItem('cookiesAccepted', 'true');
+            document.getElementById('cookie-banner').style.display = 'none';
+        }
+        if(!localStorage.getItem('cookiesAccepted')) {
+            document.getElementById('cookie-banner').style.display = 'flex';
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

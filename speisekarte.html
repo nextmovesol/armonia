@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speisekarte | Armonia Bonn</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Entdecken Sie unsere authentische griechische Speisekarte und erlesene Getränkeauswahl im Armonia Bonn-Duisdorf.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <!-- Ionicons for Icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .menu-item-row { display: flex; justify-content: space-between; font-weight: 600; font-size: 1.05rem; gap: 15px; align-items: flex-start; }
+        .menu-item-row span:first-child { flex: 1; word-wrap: break-word; }
+        .menu-item-row span:last-child { white-space: nowrap; text-align: right; flex-shrink: 0; }
+        .menu-item-desc { color: var(--text-muted); font-size: 0.9rem; margin-top: 5px; }
+        .menu-list-item { padding: 15px 0; border-bottom: 1px dashed #eee; }
+        .menu-list-item:last-child { border-bottom: none; }
+        .category-header { color: var(--primary-color); border-bottom: 2px solid var(--secondary-color); padding-bottom: 10px; margin-bottom: 20px; font-size: 1.3rem; }
+    </style>
+</head>
+<body class="menu-page">
+
+    <!-- Header -->
+    <header id="main-header">
+        <div class="container nav-container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <img src="Bilder/logo-transparent.png" alt="Armonia Logo">
+                </a>
+                <div class="nav-links">
+                    <a href="index.html#hero">Start</a>
+                    <a href="index.html#about">Über uns</a>
+                    <a href="speisekarte.html" style="color: var(--primary-color);">Speisekarte</a>
+                    <a href="index.html#gallery">Galerie</a>
+                    <a href="index.html#reviews">Bewertungen</a>
+                    <a href="index.html#contact">Kontakt</a>
+                    <a href="https://www.instagram.com/armonia_restaurant/" target="_blank" class="social-link header-instagram">
+                        <ion-icon name="logo-instagram"></ion-icon>
+                    </a>
+                    <a href="index.html#contact" class="btn btn-primary">Reservieren</a>
+                </div>
+                <div class="mobile-toggle" id="mobile-menu-btn">
+                    <ion-icon name="menu-outline"></ion-icon>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-close" id="mobile-menu-close">
+            <ion-icon name="close-outline"></ion-icon>
+        </div>
+        <div class="mobile-nav-links">
+            <a href="index.html#hero">Start</a>
+            <a href="index.html#about">Über uns</a>
+            <a href="speisekarte.html" style="color: var(--primary-color);">Speisekarte</a>
+            <a href="index.html#gallery">Galerie</a>
+            <a href="index.html#reviews">Bewertungen</a>
+            <a href="index.html#contact">Kontakt</a>
+            <a href="https://www.instagram.com/armonia_restaurant/" target="_blank" class="social-link">
+                <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+            <a href="index.html#contact" class="btn btn-primary">Reservieren</a>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background: url('Bilder/aussen.jpg') center/cover fixed; padding: 150px 0 80px; position: relative; color: white; text-align: center;">
+        <div style="position: absolute; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.6);"></div>
+        <div class="container" style="position: relative; z-index: 1;">
+            <h1>Speise- und Getränkekarte</h1>
+            <p style="font-size: 1.2rem; max-width: 600px; margin: 0 auto;">Authentische mediterrane Küche, frisch und mit Leidenschaft für Sie zubereitet.</p>
+        </div>
+    </section>
+
+    <!-- Menu Content -->
+    <section class="menu-details" style="background-color: var(--secondary-color);">
+        <img src="Bilder/eukalyptus-rechts.png" class="decor-eucalyptus decor-right" alt="" aria-hidden="true" style="top: 10%;">
+        <div class="container">
+            
+            <!-- Speisen Grid -->
+            <div id="speisen" style="margin-bottom: 80px;">
+                <div class="text-center" style="margin-bottom: 50px;">
+                    <span class="section-tag"><ion-icon name="restaurant-outline"></ion-icon> Warme & Kalte Speisen</span>
+                    <h2>Aus unserer Küche</h2>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; align-items: start;">
+                    
+                    <!-- Vorspeisen -->
+                    <div class="menu-category" style="background: white; padding: 40px; border-radius: var(--border-radius); box-shadow: var(--shadow-sm);">
+                        <h3 class="category-header">MEZZE (Vorspeisen)</h3>
+                        <ul style="list-style: none; padding: 0;">
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Tzatziki</span><span>5,90 €</span></div><div class="menu-item-desc">von griechischem Joghurt, Gurke, Knoblauch und Dill</div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Taramas</span><span>7,00 €</span></div><div class="menu-item-desc">Fischroggencreme mit Schnittlauchöl</div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Prosciutto di Parma</span><span>8,50 €</span></div><div class="menu-item-desc">fein aufgeschnitten</div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Geschmorter Spitzkohl</span><span>9,00 €</span></div><div class="menu-item-desc">mit Erdnussmayonnaise und Haselnüssen</div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Spinatbällchen</span><span>7,90 €</span></div><div class="menu-item-desc">mit Feta und Minzjoghurt</div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Gefüllte Weinblätter</span><span>8,50 €</span></div><div class="menu-item-desc">mit Hackfleisch, Reis und Zitronensauce</div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Gebackene Riesenbohnen</span><span>9,90 €</span></div><div class="menu-item-desc">mit Chorizo und Feta</div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Gebackener Feta</span><span>9,00 €</span></div><div class="menu-item-desc">mit Tomatenmarmelade</div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Auberginenkroketten</span><span>7,90 €</span></div><div class="menu-item-desc">mit Käse und Tomatensauce</div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Gebackene Zucchini</span><span>7,50 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Blumenkohlsalat</span><span>8,50 €</span></div><div class="menu-item-desc">mit Tahini-Joghurt, Granatapfel, Cashews und Koriander</div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Bauernsalat</span><span>11,50 €</span></div><div class="menu-item-desc">Tomate, Gurke, Paprika, Zwiebel, Feta und Olive</div></li>
+                        </ul>
+                    </div>
+
+                    <!-- Fleisch & Fisch -->
+                    <div>
+                        <div class="menu-category" style="background: white; padding: 40px; border-radius: var(--border-radius); box-shadow: var(--shadow-sm); margin-bottom: 40px;">
+                            <h3 class="category-header">FLEISCHGERICHTE</h3>
+                            <ul style="list-style: none; padding: 0;">
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Souvlaki vom Schwein</span><span>12,50 €</span></div><div class="menu-item-desc">gegrillter Schweinefiletspieß mit Joghurt-Senfsauce</div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Souvlaki vom Lamm</span><span>13,90 €</span></div><div class="menu-item-desc">gegrillter Lammspieß mit Joghurt-Senfsauce</div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Souvlaki vom Huhn</span><span>12,00 €</span></div><div class="menu-item-desc">gegrillter Hähnchenbrustspieß mit Cocktailsauce</div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Bifteki</span><span>13,20 €</span></div><div class="menu-item-desc">Hacksteak vom Schwein und Rind mit Käse und Tomatensauce</div></li>
+                            </ul>
+                        </div>
+
+                        <div class="menu-category" style="background: white; padding: 40px; border-radius: var(--border-radius); box-shadow: var(--shadow-sm);">
+                            <h3 class="category-header">FISCHGERICHTE</h3>
+                            <ul style="list-style: none; padding: 0;">
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Frittierte Sardinen</span><span>9,90 €</span></div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Frittierte Calamaretti</span><span>13,50 €</span></div><div class="menu-item-desc">mit Chilimayonnaise</div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Garnelen Saganaki</span><span>14,50 €</span></div><div class="menu-item-desc">gebratene Garnelen, Tomatensauce und Fetakäse</div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Gegrillter Oktopus</span><span>19,90 €</span></div><div class="menu-item-desc">mit Fava und Citrusvinaigrette</div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Wolfsbarschfilet</span><span>15,00 €</span></div><div class="menu-item-desc">mit Belugalinsen</div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Kabeljaufilet</span><span>18,50 €</span></div><div class="menu-item-desc">mit Beurre Blanc und Spinat</div></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Beilagen & Dessert -->
+                    <div>
+                        <div class="menu-category" style="background: white; padding: 40px; border-radius: var(--border-radius); box-shadow: var(--shadow-sm); margin-bottom: 40px;">
+                            <h3 class="category-header">BEILAGEN</h3>
+                            <ul style="list-style: none; padding: 0;">
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Frittierte Kartoffelscheiben</span><span>5,50 €</span></div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Rosmarinkartoffeln</span><span>5,50 €</span></div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Bunter Salat</span><span>5,50 €</span></div></li>
+                            </ul>
+                        </div>
+
+                        <div class="menu-category" style="background: white; padding: 40px; border-radius: var(--border-radius); box-shadow: var(--shadow-sm);">
+                            <h3 class="category-header">DESSERTS</h3>
+                            <ul style="list-style: none; padding: 0;">
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Schokoladensoufflé</span><span>11,00 €</span></div><div class="menu-item-desc">mit Vanillesauce und Himbeersorbet, flüssiger Kern</div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Engelshaar</span><span>10,00 €</span></div><div class="menu-item-desc">Knusprig, gefüllt mit Käse, dazu Kaymakeis</div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Creme Brulée</span><span>9,00 €</span></div><div class="menu-item-desc">mit Himbeersorbet</div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Affogato al caffè</span><span>6,50 €</span></div><div class="menu-item-desc">"ertrunkenes" Vanilleeis</div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span style="color:var(--primary-color);">DESSERTWEINE</span><span></span></div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Sunday Süßwein Mylonas Winery (0,1l)</span><span>6,00 €</span></div><div class="menu-item-desc">Aroma von Aprikose und Honig, ausgewogen, frisch und leicht</div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Portwein Tawny (0,1l)</span><span>6,00 €</span></div><div class="menu-item-desc">kräftig, im Holzfass gereift</div></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Getränkekarte Grid -->
+            <div id="getraenke">
+                <div class="text-center" style="margin-bottom: 50px;">
+                    <span class="section-tag"><ion-icon name="wine-outline"></ion-icon> Erfrischendes & Weine</span>
+                    <h2>Getränkekarte</h2>
+                </div>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; align-items: start;">
+                    
+                    <div>
+                        <div class="menu-category" style="background: white; padding: 40px; border-radius: var(--border-radius); box-shadow: var(--shadow-sm); margin-bottom: 40px;">
+                            <h3 class="category-header">ALKOHOLFREI</h3>
+                            <ul style="list-style: none; padding: 0;">
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Wasser</span><span>0,25l / 0,75l</span></div><div class="menu-item-desc">mit/ohne Kohlensäure (2,80 € / 6,90 €)</div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Softdrinks (0,2l)</span><span>2,80 €</span></div><div class="menu-item-desc">Coca Cola / Fanta / Sprite / Apfelschorle</div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Säfte (0,2l)</span><span>3,20 €</span></div><div class="menu-item-desc">Orangensaft / Apfelsaft</div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Epsa (0,23l)</span><span>2,90 €</span></div><div class="menu-item-desc">Zitrone / Orange</div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Alkoholfreies Weizen (0,5l)</span><span>5,00 €</span></div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Jever Fun (0,3l)</span><span>3,90 €</span></div></li>
+                            </ul>
+                        </div>
+
+                        <div class="menu-category" style="background: white; padding: 40px; border-radius: var(--border-radius); box-shadow: var(--shadow-sm);">
+                            <h3 class="category-header">WARME GETRÄNKE</h3>
+                            <ul style="list-style: none; padding: 0;">
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Kaffee</span><span>2,90 €</span></div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Espresso</span><span>2,90 €</span></div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Espresso doppelt</span><span>3,90 €</span></div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Cappuccino</span><span>3,50 €</span></div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Tee</span><span>3,10 €</span></div><div class="menu-item-desc">Verschiedene Sorten</div></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="menu-category" style="background: white; padding: 40px; border-radius: var(--border-radius); box-shadow: var(--shadow-sm); margin-bottom: 40px;">
+                            <h3 class="category-header">BIERE</h3>
+                            <ul style="list-style: none; padding: 0;">
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Kölsch vom Fass</span><span>0,2l: 2,90 € / 0,3l: 3,90 €</span></div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Radeberger Pils (0,3l)</span><span>4,20 €</span></div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Weizen (0,5l)</span><span>5,00 €</span></div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Mythos (0,3l)</span><span>3,90 €</span></div></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="menu-category" style="background: white; padding: 40px; border-radius: var(--border-radius); box-shadow: var(--shadow-sm);">
+                            <h3 class="category-header">APERITIFS & SPIRITUOSEN</h3>
+                            <ul style="list-style: none; padding: 0;">
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Aperol Spritz / Campari Orange</span><span>7,50 €</span></div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Gin Tonic</span><span>8,00 €</span></div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Ouzo Pilava / Plomari (2cl)</span><span>4,90 € / 5,50 €</span></div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Ramazotti / Averna / Sambucca (2cl)</span><span>3,90 €</span></div></li>
+                                <li class="menu-list-item"><div class="menu-item-row"><span>Tsipouro Trester/Premium (2cl)</span><span>5,20 € / 7,20 €</span></div></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="menu-category" style="background: white; padding: 40px; border-radius: var(--border-radius); box-shadow: var(--shadow-sm);">
+                        <h3 class="category-header">SCHAUMWEIN & ALKOHOLFREI</h3>
+                        <ul style="list-style: none; padding: 0;">
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Amalia Brut Mosxofilero</span><span>0,1l: 7,90 € / Fl. 36,00 €</span></div><div class="menu-item-desc">feinperlig, Zitrusblüten und Honig, knackige Säure</div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Kir Yianni Akakies Sparkling Rose</span><span>0,1l: 6,90 € / Fl. 33,00 €</span></div><div class="menu-item-desc">Erdbeeren und Kirschen, lebendige Säure</div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Karanika extra brut Cuvee speciale</span><span>Fl. 48,00 €</span></div><div class="menu-item-desc">90% Xinomavro, 10% Assyrtiko, Champagne-Methode</div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Freixenet 0,0 % Rose (Alkoholfrei)</span><span>0,1l: 6,00 € / Fl. 24,00 €</span></div><div class="menu-item-desc">Erdkeeren, Himbeeren, dezent würzig</div></li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-category" style="background: white; padding: 40px; border-radius: var(--border-radius); box-shadow: var(--shadow-sm);">
+                        <h3 class="category-header">WEISSWEINE (GRIECHENLAND)</h3>
+                        <ul style="list-style: none; padding: 0;">
+                            <li class="menu-list-item"><div class="menu-item-row"><span>RIZA Moschofilero Roditis Nemea</span><span>Gl. 5,90 € / Fl. 24,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Symposium Tatakis Mouskat</span><span>Gl. 5,90 € / Fl. 24,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Malagousia Ktima Gerovassiliou</span><span>Gl. 8,50 € / Fl. 39,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Savatiano Old vines Papagiannakos</span><span>Gl. 6,50 € / Fl. 27,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Areti Assyrtiko Biblia Hora Estate</span><span>Gl. 9,50 € / Fl. 39,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Atlantis Argyros Cuvee Santorini</span><span>Gl. 7,90 € / Fl. 29,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Estate Argyros Santorini Assyrtiko</span><span>Fl. 55,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Assyrtiko Erithrou Rodou</span><span>Fl. 48,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Nykteri Santorini</span><span>Fl. 75,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Palpo Chardonnay Single Vineyard</span><span>Fl. 47,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>FUME Papaioannou Chardonnay</span><span>Fl. 36,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Enea Savatiano Muses Estate</span><span>Fl. 31,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Aspros Lagos Vidiano Kreta</span><span>Fl. 52,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Assyrtiko in Anthesis (Bio)</span><span>Fl. 35,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Assyrtiko Wild Ferment Gaia Wines</span><span>Fl. 65,00 €</span></div></li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-category" style="background: white; padding: 40px; border-radius: var(--border-radius); box-shadow: var(--shadow-sm);">
+                        <h3 class="category-header">RETSINA & ROSÉWEIN</h3>
+                        <ul style="list-style: none; padding: 0;">
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Retsina Kechribari</span><span>0,5l: 11,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Retsina tear of the pine</span><span>Fl. 34,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Cuvee Prestige Rose Domaine Skouras</span><span>Gl. 5,90 € / Fl. 24,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Alfa Estate Rose Hedgehog</span><span>Fl. 33,00 €</span></div></li>
+                        </ul>
+                        <h3 class="category-header" style="margin-top: 30px;">WEISSWEIN (Außerhalb GR)</h3>
+                        <ul style="list-style: none; padding: 0;">
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Einblick No.1 N. Köwerich</span><span>Gl. 6,50 € / Fl. 26,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Riesling trocken Dr. Bürklin-Wolf</span><span>Fl. 29,00 €</span></div></li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-category" style="background: white; padding: 40px; border-radius: var(--border-radius); box-shadow: var(--shadow-sm);">
+                        <h3 class="category-header">ROTWEINE</h3>
+                        <ul style="list-style: none; padding: 0;">
+                            <li class="menu-list-item"><div class="menu-item-row"><span>The Hills of NOTOS Merlot & Mavroudi</span><span>Gl. 5,90 € / Fl. 24,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Esperinos Tatakis Mandilaria Merlot</span><span>Gl. 5,90 € / Fl. 24,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Thema Pavlidis Agiorgitiko-Syra</span><span>Gl. 8,50 € / Fl. 35,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>St. Georg Skouras Agiorgitiko</span><span>Gl. 7,50 € / Fl. 29,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Fallen Oak Kir Yianni Cuvee</span><span>Gl. 8,90 € / Fl. 36,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Red on Black Agiorgitiko Nemea</span><span>Gl. 6,90 € / Fl. 25,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Naoussa villages Xinomavro</span><span>Gl. 8,00 € / Fl. 33,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Nostos Alexandras (Bio) unfiltered</span><span>Fl. 46,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Xinomavro Reserve Karanikas</span><span>Fl. 58,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Avaton Ktima Gerovassiliou Cuvee</span><span>Fl. 42,00 €</span></div></li>
+                        </ul>
+                        <h3 class="category-header" style="margin-top: 30px;">ROTWEIN (Außerhalb GR)</h3>
+                        <ul style="list-style: none; padding: 0;">
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Rosso di Montalcino DOCG Altesino</span><span>Fl. 41,00 €</span></div></li>
+                            <li class="menu-list-item"><div class="menu-item-row"><span>Langhe Nebbiolo Massolino</span><span>Fl. 40,00 €</span></div></li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 60px;">
+                <p style="margin-bottom: 20px; color: var(--text-muted);">Haben Sie eine Lebensmittelallergie? Bitte fragen Sie unser Personal nach der Allergenkarte.</p>
+                <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 20px;">
+                    <a href="index.html#contact" class="btn btn-primary">Tisch reservieren</a>
+                    <a href="index.html" class="btn btn-outline">Zurück zur Startseite</a>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="Bilder/logo-transparent.png" alt="Armonia Logo">
+                    </div>
+                    <p style="opacity: 0.7; margin-bottom: 20px;">Griechisch-mediterrane Küche in Bonn-Duisdorf. Gemeinsam genießen — mit Leidenschaft und Gastfreundschaft.</p>
+                    <a href="index.html#contact" class="btn btn-outline" style="border-color: rgba(255,255,255,0.2); color: white;">Tisch reservieren</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Kontakt & Öffnungszeiten</h4>
+                    <p style="opacity: 0.7; margin-bottom: 10px;"><ion-icon name="location-outline"></ion-icon> Bonn-Duisdorf</p>
+                    <p style="opacity: 0.7; margin-bottom: 20px;"><ion-icon name="call-outline"></ion-icon> 0228 36936068</p>
+                    <p style="opacity: 0.7; font-size: 0.9rem;">
+                        <strong>Öffnungszeiten:</strong><br>
+                        Mi – Sa & So: 17:30 – 00:00<br>
+                        Mo & Di: Geschlossen
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Rechtliches</h4>
+                    <ul>
+                        <li><a href="impressum.html">Impressum</a></li>
+                        <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
+                        <li><a href="cookies.html">Cookie-Richtlinie</a></li>
+                        <li><a href="https://www.google.com/maps/place/Armonia+Restaurant+griechisch,+mediterrane+K%C3%BCche/@50.7137689,7.0453228,17z/data=!4m6!3m5!1s0x47bf1dff801c1c81:0xfb1cf06299507fe3!8m2!3d50.7137689!4d7.0453228!16s%2Fg%2F1hc95glqc" target="_blank">Google Unternehmensprofil</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div style="margin-top: 60px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); text-align: center; opacity: 0.5; font-size: 0.8rem;">
+                &copy; 2026 Armonia Restaurant. Alle Rechte vorbehalten.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Button -->
+    <a href="index.html#contact" class="btn btn-primary floating-reservieren">
+        <ion-icon name="calendar-outline" style="font-size: 1.2rem;"></ion-icon>
+        Reservieren
+    </a>
+
+    <!-- Cookie Banner -->
+    <div id="cookie-banner" style="position: fixed; bottom: 0; left: 0; width: 100%; background: #120e24; color: white; padding: 20px; z-index: 9999; display: none; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px; box-shadow: 0 -5px 20px rgba(0,0,0,0.2);">
+        <div style="flex: 1; min-width: 300px; font-size: 0.9rem; opacity: 0.9;">
+            Wir nutzen essentielle Cookies, um Funktionen wie Schriftarten (Google Fonts) und das Layout dieser Website fehlerfrei darzustellen. Mit Klick auf "Akzeptieren" stimmen Sie der Nutzung zu. <a href="datenschutz.html" style="color: #fff; text-decoration: underline;">Datenschutzerklärung</a> | <a href="cookies.html" style="color: #fff; text-decoration: underline;">Cookie-Richtlinie</a>
+        </div>
+        <div style="display: flex; gap: 10px;">
+            <button onclick="acceptCookies()" class="btn btn-primary" style="padding: 10px 20px; border-radius: 8px;">Akzeptieren</button>
+            <button onclick="acceptCookies()" class="btn btn-outline" style="padding: 10px 20px; border-radius: 8px; border-color: rgba(255,255,255,0.3); color: white;">Nur Essentielle</button>
+        </div>
+    </div>
+    <script>
+        function acceptCookies() {
+            localStorage.setItem('cookiesAccepted', 'true');
+            document.getElementById('cookie-banner').style.display = 'none';
+        }
+        if(!localStorage.getItem('cookiesAccepted')) {
+            document.getElementById('cookie-banner').style.display = 'flex';
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

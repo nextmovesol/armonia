@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookie-Richtlinie | Armonia Bonn</title>
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header id="main-header" style="background: rgba(255, 255, 255, 1);">
+        <div class="container nav-container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <img src="Bilder/logo-transparent.png" alt="Armonia Logo">
+                </a>
+                <div class="nav-links">
+                    <a href="index.html#hero">Start</a>
+                    <a href="index.html#about">Über uns</a>
+                    <a href="speisekarte.html">Speisekarte</a>
+                    <a href="index.html#gallery">Galerie</a>
+                    <a href="index.html#contact">Kontakt</a>
+                </div>
+                <div class="mobile-toggle" id="mobile-menu-btn">
+                    <ion-icon name="menu-outline"></ion-icon>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-close" id="mobile-menu-close">
+            <ion-icon name="close-outline"></ion-icon>
+        </div>
+        <div class="mobile-nav-links">
+            <a href="index.html#hero">Start</a>
+            <a href="index.html#about">Über uns</a>
+            <a href="speisekarte.html">Speisekarte</a>
+            <a href="index.html#contact">Kontakt</a>
+        </div>
+    </div>
+
+    <!-- Content -->
+    <section style="padding-top: 150px; min-height: 70vh;">
+        <div class="container">
+            <h1 style="color: var(--primary-color); margin-bottom: 30px;">Cookie-Richtlinie</h1>
+            
+            <div style="background: var(--secondary-color); padding: 40px; border-radius: var(--border-radius); box-shadow: var(--shadow-sm); line-height: 1.8;">
+                <h3 style="margin-bottom: 15px;">Was sind Cookies?</h3>
+                <p>Cookies sind kleine Textdateien, die auf Ihrem Endgerät gespeichert werden, wenn Sie unsere Website besuchen. Sie helfen uns dabei, die Website funktionsfähig zu machen und bestimmte User-Präferenzen zu speichern.</p>
+                
+                <h3 style="margin-top: 30px; margin-bottom: 15px;">Welche Cookies verwenden wir?</h3>
+                <p><strong>1. Essenzielle (Notwendige) Cookies</strong><br>
+                Diese Cookies sind zwingend erforderlich, damit die grundlegenden Funktionen unserer Website einwandfrei funktionieren. Dazu gehört insbesondere das Speichern Ihrer Entscheidung in unserem Cookie-Zustimmungs-Banner (Consent-Cookie).</p>
+                
+                <p><strong>[Weitere Cookie-Arten eintragen, sofern z.B. Google Analytics genutzt wird]</strong><br>
+                Sollten wir zukünftig Analyse-, Werbe- oder andere nicht-essentielle Drittanbieter-Tools einsetzen, werden wir Sie an dieser Stelle darüber informieren und Ihre explizite Zustimmung vor deren Einsatz anfordern.</p>
+
+                <h3 style="margin-top: 30px; margin-bottom: 15px;">Ihre Cookie-Einstellungen</h3>
+                <p>Sie können in Ihrem Webbrowser jederzeit einstellen, wie mit Cookies umgegangen wird, und gesetzte Cookies löschen. Wenn Sie essenzielle Cookies deaktivieren, kann dies jedoch zu Funktionseinschränkungen auf dieser Website führen.</p>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px;">
+                <button onclick="localStorage.removeItem('cookiesAccepted'); alert('Ihre Cookie-Entscheidung wurde zurückgesetzt. Beim nächsten Seitenaufruf erscheint der Banner erneut.'); location.reload();" class="btn btn-outline">Cookie-Entscheidung zurücksetzen</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="Bilder/logo-transparent.png" alt="Armonia Logo">
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Rechtliches</h4>
+                    <ul>
+                        <li><a href="impressum.html">Impressum</a></li>
+                        <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
+                        <li><a href="cookies.html" style="color: white; font-weight: bold;">Cookie-Richtlinie</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <a href="index.html" class="btn btn-outline" style="border-color: rgba(255,255,255,0.2); color: white;">Zurück zur Startseite</a>
+                </div>
+            </div>
+            <div style="margin-top: 60px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); text-align: center; opacity: 0.5; font-size: 0.8rem;">
+                &copy; 2026 Armonia Restaurant. Alle Rechte vorbehalten.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
